@@ -21,49 +21,73 @@
 ## Game scenarios and scores:
 ### Scenario 0
 score: 152, moves: 64
+![](https://github.com/yevgenyl/ex2/blob/master/git_res/0.png?raw=true)
 ### Scenario 1
 score: 597, moves: 252
+![](https://github.com/yevgenyl/ex2/blob/master/git_res/1.png?raw=true)
 ### Scenario 2
 score: 300, moves: 97
+![](https://github.com/yevgenyl/ex2/blob/master/git_res/2.png?raw=true)
 ### Scenario 3
 score: 1000, moves: 343
+![](https://github.com/yevgenyl/ex2/blob/master/git_res/3.png?raw=true)
 ### Scenario 4
 score: 350, moves: 118
+![](https://github.com/yevgenyl/ex2/blob/master/git_res/4.png?raw=true)
 ### Scenario 5
 score: 708, moves: 278
+![](https://github.com/yevgenyl/ex2/blob/master/git_res/5.png?raw=true)
 ### Scenario 6
 score: 85, moves: 37
+![](https://github.com/yevgenyl/ex2/blob/master/git_res/6.png?raw=true)
 ### Scenario 7
 score: 396, moves: 196
+![](https://github.com/yevgenyl/ex2/blob/master/git_res/7.png?raw=true)
 ### Scenario 8
 score: 130, moves: 70
+![](https://github.com/yevgenyl/ex2/blob/master/git_res/8.png?raw=true)
 ### Scenario 9
 score: 516, moves: 251
+![](https://github.com/yevgenyl/ex2/blob/master/git_res/9.png?raw=true)
 ### Scenario 10
 score: 159, moves: 76
+![](https://github.com/yevgenyl/ex2/blob/master/git_res/10.png?raw=true)
 ### Scenario 11
 score: 2375, moves: 689
+![](https://github.com/yevgenyl/ex2/blob/master/git_res/11.png?raw=true)
 ### Scenario 12
 score: 66, moves: 39
+![](https://github.com/yevgenyl/ex2/blob/master/git_res/12.png?raw=true)
 ### Scenario 13
 score: 511, moves: 315
+![](https://github.com/yevgenyl/ex2/blob/master/git_res/13.png?raw=true)
 ### Scenario 14
 score: 140, moves: 86
+![](https://github.com/yevgenyl/ex2/blob/master/git_res/14.png?raw=true)
 ### Scenario 15
 score: 337, moves: 181
+![](https://github.com/yevgenyl/ex2/blob/master/git_res/15.png?raw=true)
 ### Scenario 16
 score: 193, moves: 77
+![](https://github.com/yevgenyl/ex2/blob/master/git_res/16.png?raw=true)
 ### Scenario 17
 score: 1231, moves: 480
+![](https://github.com/yevgenyl/ex2/blob/master/git_res/17.png?raw=true)
 ### Scenario 18
 score: 40, moves: 31
+![](https://github.com/yevgenyl/ex2/blob/master/git_res/18.png?raw=true)
 ### Scenario 19
 score: 415, moves: 276
+![](https://github.com/yevgenyl/ex2/blob/master/git_res/19.png?raw=true)
 ### Scenario 20
 score: 200, moves: 117
+![](https://github.com/yevgenyl/ex2/blob/master/git_res/20.png?raw=true)
 ### Scenario 21
 score: 349, moves: 207
+![](https://github.com/yevgenyl/ex2/blob/master/git_res/21.png?raw=true)
 ### Scenario 22
 score: 254, moves: 109
+![](https://github.com/yevgenyl/ex2/blob/master/git_res/22.png?raw=true)
 ### Scenario 23
 score: 1401, moves: 524
+![](https://github.com/yevgenyl/ex2/blob/master/git_res/23.png?raw=true)
