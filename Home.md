@@ -1,1 +1,3 @@
-Welcome to the ex2 wiki!
+# Welcome to Pokemon Game Wiki!
+
+
