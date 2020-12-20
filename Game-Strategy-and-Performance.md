@@ -17,3 +17,53 @@
 6) After for loop ends, sleep the minimum time (from the sorted array of times).
 7) Before the next beginning of the for loop, subtract the last minimum time from agent's current times. Except an agent who needs to complete an edge after catching a Pokemon.
 8) Repeat until the end of game.
+
+## Game scenarios and scores:
+### Scenario 0
+score: 152, moves: 64
+### Scenario 1
+score: 597, moves: 252
+### Scenario 2
+score: 300, moves: 97
+### Scenario 3
+score: 1000, moves: 343
+### Scenario 4
+score: 350, moves: 118
+### Scenario 5
+score: 708, moves: 278
+### Scenario 6
+score: 85, moves: 37
+### Scenario 7
+score: 396, moves: 196
+### Scenario 8
+score: 130, moves: 70
+### Scenario 9
+score: 516, moves: 251
+### Scenario 10
+score: 159, moves: 76
+### Scenario 11
+score: 2375, moves: 689
+### Scenario 12
+score: 66, moves: 39
+### Scenario 13
+score: 511, moves: 315
+### Scenario 14
+score: 140, moves: 86
+### Scenario 15
+score: 337, moves: 181
+### Scenario 16
+score: 152, moves: 64
+### Scenario 17
+score: 152, moves: 64
+### Scenario 18
+score: 152, moves: 64
+### Scenario 19
+score: 152, moves: 64
+### Scenario 20
+score: 152, moves: 64
+### Scenario 21
+score: 152, moves: 64
+### Scenario 22
+score: 152, moves: 64
+### Scenario 23
+score: 152, moves: 64
