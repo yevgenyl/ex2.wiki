@@ -52,18 +52,18 @@ score: 140, moves: 86
 ### Scenario 15
 score: 337, moves: 181
 ### Scenario 16
-score: 152, moves: 64
+score: 193, moves: 77
 ### Scenario 17
-score: 152, moves: 64
+score: 1231, moves: 480
 ### Scenario 18
-score: 152, moves: 64
+score: 40, moves: 31
 ### Scenario 19
-score: 152, moves: 64
+score: 415, moves: 276
 ### Scenario 20
-score: 152, moves: 64
+score: 200, moves: 117
 ### Scenario 21
-score: 152, moves: 64
+score: 349, moves: 207
 ### Scenario 22
-score: 152, moves: 64
+score: 254, moves: 109
 ### Scenario 23
-score: 152, moves: 64
+score: 1401, moves: 524
